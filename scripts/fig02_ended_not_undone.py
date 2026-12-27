@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Fig. 2: where declines outlast ordinary fluctuation, and how often the lost level returns."""
 from figkit2 import *
-T = pd.read_csv(R / "typology_cells.csv"); A = pd.read_csv(R / "typology_aquifers.csv"); H = pd.read_csv(R / "lockin_hazard_by_age_band.csv"); G = pd.read_csv(R / "after_reversal.csv"); K = pd.read_csv(R / "after_reversal_curves.csv")
+T = pd.read_csv(R / "typology_cells.csv"); A = pd.read_csv(R / "typology_aquifers.csv")
 from scipy.stats import spearmanr
 s = Sheet(180); T["u"] = T.rate.rank(pct=True); T["v"] = T.S10.rank(pct=True); T = T.sort_values("n_wells", ascending=False); col = bivar(T.u.values, T.v.values); size = 3.0 + 0.42 * np.sqrt(T.n_wells.values)
 am = s.ax(6, 3, 102, 55, "a", 0.8, 3.2); ext = (-126, -66, 23.4, 50.2); basemap(am, ext, lw=0.35); am.scatter(T.lon, T.lat, s=size, c=col, edgecolors=INK, linewidths=0.3, zorder=4)

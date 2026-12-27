@@ -35,4 +35,5 @@ Python 3.12 with the packages in `requirements.txt`. Run from the repository roo
 ## Contents
 
 - `scripts/` analysis and figure code
+- Figures 3, 4 and 5 can be redrawn from `results/` alone. The maps (Figs. 1, 2, 6 and S3) also need `data_external/basemap_lines_50m.npz`, which `16_convert_basemap.py` makes from the Natural Earth files. Figures 1 and 6 and most supplementary figures read well-level files that steps 1–7 rebuild from the source data.
 - `results/` derived tables behind the figures and the numbers in the text. `outlook_wells_sites.csv` lists the outlook by station number; coordinates and depths can be joined from the source data by `StnID`, or the file can be rebuilt with step 7.
