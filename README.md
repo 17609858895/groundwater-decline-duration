@@ -30,7 +30,7 @@ Python 3.12 with the packages in `requirements.txt`. Run from the repository roo
 | 5 | `04_benchmark_20models.py`, `04b_stacking_topsis.py`, `04c_stacking_forward.py`, `08_snapshot_and_shap.py` | 20 classifiers and their stacked combinations, feature attribution |
 | 6 | `15_causal_wet_year.py` (`SPEC=yfdecade` main; `yearfold`, `decade`, `year`), `15c`, `15d`, `29_wet_year_replication.py`, `32_wet_year_levels.py`, `34_level_response_checks.py`, `40_weather_and_trend_response.py`, `42_level_response_groups.py` | effect of a wet year on reversals and on the water level, checks, alternative climate record, external countries |
 | 7 | `07_conformal_bounds.py`, `24_outlook_sensitivity.py`, `28_external_forecast.py`, `41_bound_coverage_by_length.py` | lower bounds and their coverage, current declines, external test |
-| 8 | `35_figure_tables2.py`, `36_text_numbers.py`, `fig01_…`–`fig06_…`, `figS_…`, `figkit2.py`, `figart.py`, `make_si_tables.py` | figures and supplementary tables |
+| 8 | `35_figure_tables2.py`, `36_text_numbers.py`, `fig01_…`–`fig06_…`, `figS_…`, `figkit2.py`, `figart.py`, `export_subfigures.py`, `make_si_tables.py` | figures, single panels and supplementary tables |
 
 ## Contents
 
