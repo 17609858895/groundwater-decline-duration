@@ -1,0 +1,10 @@
+best_single,Random forest
+best_stack,Stack: NNLS convex
+spearman_spatial_forward,0.8947368421052632
+picked_1985,HistGB
+picked_1990,CatBoost
+picked_1995,Random forest
+picked_2000,Random forest
+picked_2005,Random forest
+picked_2010,Random forest
+picked_2012,Random forest

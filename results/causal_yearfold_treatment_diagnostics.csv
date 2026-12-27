@@ -1,0 +1,16 @@
+,0
+R2_treatment_from_controls,-0.014293997079286802
+R2_treatment_unshrunk,-0.1271568319257974
+shrink_weight_treatment,0.0930301614980388
+shrink_weight_outcome,0.9803624029726745
+AUC_outcome_from_controls,0.8077336082121689
+AUC_wet_from_controls,0.5478775527508843
+propensity_q01,0.12113859680138928
+propensity_q50,0.15647920744499833
+propensity_q99,0.2436351612175568
+share_trimmed,0.0
+n,548455.0
+n_all,548455.0
+share_complete_3yr,1.0
+corr_D_Dlag,0.10377358868100009
+R2_placebo_treatment_from_controls,-0.01457343073984374

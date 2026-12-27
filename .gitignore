@@ -1,0 +1,6 @@
+__pycache__/
+data_cache/
+data_cache_ext/
+data_jasechko2023/
+data_external/
+cru_ts_4.08/

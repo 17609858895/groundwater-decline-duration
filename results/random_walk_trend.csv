@@ -1,0 +1,41 @@
+set,series,rep,what,group,value,n
+training,observed,0,median trend by elapsed time,0-3 yr,0.1859717220067978,475682
+training,observed,0,median trend by elapsed time,4-10 yr,0.07147522270679474,241121
+training,observed,0,median trend by elapsed time,>10 yr,0.11231841892004013,62734
+training,observed,0,trend above zero in year 10,all,0.7663922793074085,10569
+training,observed,0,trend above 0.1 in year 10,all,0.5312706973223579,10569
+training,random walk,1,median trend by elapsed time,0-3 yr,0.20963093638420105,440638
+training,random walk,1,median trend by elapsed time,4-10 yr,0.08988833427429199,249529
+training,random walk,1,median trend by elapsed time,>10 yr,0.059457629919052124,56336
+training,random walk,1,trend above zero in year 10,all,0.786039047873763,11217
+training,random walk,1,trend above 0.1 in year 10,all,0.5382900953909245,11217
+training,random walk,2,median trend by elapsed time,0-3 yr,0.2100829780101776,439712
+training,random walk,2,median trend by elapsed time,4-10 yr,0.08771667629480362,249889
+training,random walk,2,median trend by elapsed time,>10 yr,0.05912994220852852,56703
+training,random walk,2,trend above zero in year 10,all,0.7888424980012436,11257
+training,random walk,2,trend above 0.1 in year 10,all,0.5395753753220218,11257
+training,random walk,3,median trend by elapsed time,0-3 yr,0.21012336015701294,440700
+training,random walk,3,median trend by elapsed time,4-10 yr,0.08733993768692017,250320
+training,random walk,3,median trend by elapsed time,>10 yr,0.06087951734662056,57611
+training,random walk,3,trend above zero in year 10,all,0.7832007073386383,11310
+training,random walk,3,trend above 0.1 in year 10,all,0.5282935455349248,11310
+external,observed,0,median trend by elapsed time,0-3 yr,0.22203674912452698,117103
+external,observed,0,median trend by elapsed time,4-10 yr,0.053944703191518784,46105
+external,observed,0,median trend by elapsed time,>10 yr,0.04680008068680763,4253
+external,observed,0,trend above zero in year 10,all,0.7466281310211946,1038
+external,observed,0,trend above 0.1 in year 10,all,0.4508670520231214,1038
+external,random walk,1,median trend by elapsed time,0-3 yr,0.2757502794265747,103094
+external,random walk,1,median trend by elapsed time,4-10 yr,0.12505638599395752,50070
+external,random walk,1,median trend by elapsed time,>10 yr,0.06473846733570099,5853
+external,random walk,1,trend above zero in year 10,all,0.8018702513150204,1711
+external,random walk,1,trend above 0.1 in year 10,all,0.5622443015780245,1711
+external,random walk,2,median trend by elapsed time,0-3 yr,0.2744692862033844,103849
+external,random walk,2,median trend by elapsed time,4-10 yr,0.12995421886444092,50471
+external,random walk,2,median trend by elapsed time,>10 yr,0.07743896543979645,5757
+external,random walk,2,trend above zero in year 10,all,0.8024837374334713,1691
+external,random walk,2,trend above 0.1 in year 10,all,0.5789473684210527,1691
+external,random walk,3,median trend by elapsed time,0-3 yr,0.2756669521331787,104262
+external,random walk,3,median trend by elapsed time,4-10 yr,0.1312066614627838,51065
+external,random walk,3,median trend by elapsed time,>10 yr,0.0740535706281662,5657
+external,random walk,3,trend above zero in year 10,all,0.81195079086116,1707
+external,random walk,3,trend above 0.1 in year 10,all,0.5893380199179847,1707

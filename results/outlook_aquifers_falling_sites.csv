@@ -1,0 +1,404 @@
+aquifer,wells,sites,t,a,t_all,rate
+Abbotsford-Sumas Aquifer,1,1,0.0,0.0,0.0,0.03076477
+Aguadilla-Hatillo Region,1,1,0.0,0.0,0.0,2.5536132
+Albuquerque Basin,13,12,7.0,7.0,7.0,0.06690369
+Allier Basin,13,13,0.0,0.0,0.0,0.13800049
+Alsatian Aquifer and Upper Rhine Valley,59,59,4.0,5.0,14.0,-0.0040008547
+Amargosa Desert,10,9,5.0,3.0,7.0,0.016763878
+Antelope Plain and Lost Hills,20,16,12.0,12.0,14.0,0.30530656
+Antelope Valley,66,64,32.0,25.0,40.0,0.14844254
+Arbuckle-Simpson Aquifer,3,3,0.0,0.0,0.0,1.3804345
+Arecibo-Manati and Vega Baja-Toa Baja Regions,5,5,0.0,0.0,0.0,0.15819336
+Ashley Valley,2,2,2.0,2.0,2.0,0.0414527125
+Assiniboine Delta,44,39,0.0,5.0,0.0,0.152499935
+Astian Aquifer,7,7,0.0,0.0,0.0,0.00050048827
+Avra Valley,6,6,3.0,2.0,3.0,0.21867675
+Bacon Terrace,1,1,0.0,0.0,0.0,0.057757568
+Balcones Fault Zone,40,39,0.0,0.0,0.0,1.5854954
+Bear Lake Valley,1,1,0.0,0.0,0.0,0.43312082
+Bear River Bay,8,8,0.0,1.0,0.0,0.191948545
+Beaver Valley,9,9,0.0,0.0,0.0,0.35783568
+Bellefontaine Upland and Mad River Interlobate Plain,1,1,0.0,0.0,0.0,0.013106384
+Beryl-Enterprise Subarea,12,12,9.0,8.0,9.0,0.39898743000000003
+Big Chino Valley,1,1,1.0,1.0,1.0,0.10865478
+Big Valley in northern California,4,1,0.0,0.0,0.0,0.24673546000000002
+Biscayne Aquifer,27,27,6.0,4.0,15.0,-0.0109729
+Bluffton Till Plain,7,7,0.0,1.0,0.0,0.08717285
+Bone Spring-Victorio Peak Aquifer and Dell Valley,6,6,3.0,3.0,3.0,0.316080155
+Bridgeport Valley,6,6,0.0,0.0,0.0,0.33710967999999997
+Brussels Sands,10,9,0.0,0.0,0.0,0.12599983
+Butte Valley,1,1,0.0,0.0,0.0,0.6355078
+Cache Valley,11,11,0.0,0.0,0.0,0.3099817
+Cape Cod Aquifer,4,4,1.0,1.0,2.0,0.0600463085
+Carman Sand and Southern Carbonate Rock Aquifers,53,46,0.0,1.0,0.0,0.30199966
+Carson Valley,13,13,0.0,0.0,0.0,0.20634994
+Castle Hayne Aquifer,1,1,0.0,0.0,0.0,0.4398262
+Cedar Valley,19,19,8.0,3.0,8.0,0.46603882
+Cedar Valley near Utah Lake,12,12,3.0,7.0,3.0,0.184252325
+Central Allegheny Plateau,7,7,1.0,1.0,1.0,0.1412738
+Central Basin,792,340,230.0,172.0,265.0,0.088697048
+Central Bohemian Cretaceuos Basin,25,25,3.0,6.0,3.0,0.070999905
+Central Canterbury Plains,19,16,0.0,0.0,0.0,2.0013976
+Central Carrizo-Wilcox,40,40,1.0,0.0,1.0,0.49987022
+Central High Plains,43,43,11.0,2.0,12.0,0.44527066
+Central Minnesota Surficial and Buried Sand and Gravel Aquifers,3,2,1.0,0.0,1.0,-0.015544891
+Central Mississippi Embayment,101,101,7.0,6.0,12.0,0.13380738
+Central Parana Basin and Torres Syncline,1,1,0.0,0.0,0.0,0.47000045
+Central Paris Basin,40,39,0.0,0.0,2.0,0.12375183499999999
+Central Prince Edward Island,1,1,0.0,0.0,0.0,-0.006500244
+Central Sevier Valley,6,6,0.0,0.0,0.0,0.08647593
+Central Vienna Basin,4,4,0.0,0.0,0.0,0.11350002000000001
+Cheb Basin,1,1,0.0,0.0,0.0,-0.06000004
+Chino Basin,52,23,10.0,10.0,10.0,0.396008315
+Clayton Basin,46,32,0.0,0.0,0.0,0.029260254
+Coachella Valley,6,6,4.0,2.0,4.0,0.42619629
+Coastal Maine Crystalline Aquifers,1,1,0.0,0.0,0.0,0.0961644
+Cold Lake-Beaver River Basin,1,1,0.0,0.0,0.0,-0.08812866
+Columbus Lowland and Darby Plain,7,6,0.0,0.0,0.0,0.24262086
+Conejo Basin,4,4,0.0,0.0,1.0,0.0592828365
+Corning Basin,6,4,0.0,0.0,0.0,0.65105285
+Cosumnes Basin,8,5,0.0,0.0,0.0,0.837896705
+Coyote Springs Valley,1,1,0.0,0.0,1.0,-0.013574218
+Coyote Wells Valley,4,4,3.0,2.0,4.0,0.0444250485
+Crau Plain,1,1,0.0,0.0,0.0,-0.09899978
+Crawford Upland,1,1,0.0,0.0,0.0,-0.063398436
+Crescent Valley in northern Nevada,2,2,1.0,1.0,1.0,0.14874279499999998
+Curlew Valley,5,5,1.0,1.0,3.0,0.01508789
+Cypress-Eastend Aquifer,1,1,0.0,0.0,0.0,0.28882903
+Dakota Aquifer System,8,8,0.0,0.0,0.0,0.375437315
+Dakota Aquifer in southeast Nebraska,32,32,0.0,0.0,0.0,0.290093375
+Dale Valley,4,4,3.0,0.0,3.0,0.044956054499999995
+Dalmeny Aquifer,1,1,0.0,0.0,0.0,0.57753676
+Dauphin Lake Area,3,3,0.0,0.0,0.0,0.3580001
+Dauphine Miocene Molasses Aquifer System,18,18,0.0,1.0,0.0,0.00700120955
+Dayton Valley,6,6,1.0,2.0,1.0,0.122374573
+Deep Creek Valley,2,2,0.0,0.0,0.0,0.05516647499999999
+Delmarva Peninsula,53,41,17.0,16.0,21.0,0.101193234
+Delta-Mendota Basin,60,39,1.0,0.0,1.0,0.22677139000000002
+Denver Basin,27,24,1.0,4.0,1.0,0.14203492
+Diamond Valley in northern Nevada,1,1,1.0,1.0,1.0,0.02804184
+Dixie Valley,1,1,0.0,0.0,1.0,0.0
+Dougherty Plain and Marianna Lowlands,4,4,0.0,0.0,0.0,0.142723385
+Dublin Basin,8,6,0.0,0.0,0.0,0.345824915
+Dugway-Government Creek Valley,4,4,2.0,0.0,2.0,0.099821775
+Eagle Valley,13,13,0.0,0.0,0.0,0.2401831
+East Bay Plain,299,113,1.0,2.0,3.0,0.08839172
+East Contra Basin,58,15,0.0,0.0,0.0,0.1714502
+East Shore Area,9,9,0.0,2.0,0.0,0.6848877
+Eastern Armorican Massif,5,5,0.0,0.0,0.0,0.05099945
+Eastern Bohemian Cretaceous Basin,22,21,0.0,1.0,1.0,0.20453453
+Eastern Cambrian-Ordovician Aquifers,8,8,0.0,0.0,1.0,0.132664645
+Eastern Carrizo-Wilcox,60,60,2.0,3.0,3.0,0.237134395
+Eastern Champlain Valley Lowlands,2,2,0.0,0.0,0.0,0.19240532
+Eastern Dakota Aquifer,1,1,0.0,0.0,0.0,0.3517389
+Eastern Elsinore Valley,4,2,0.0,2.0,0.0,0.077266692
+Eastern Flatwoods Southshores,21,19,3.0,3.0,6.0,-0.011277619
+Eastern Highland Rim,7,7,0.0,0.0,0.0,0.26683
+Eastern Imperial and Amos and Oligby Valleys,3,3,3.0,3.0,3.0,0.52212405
+Eastern Kankakee Plains,1,1,0.0,0.0,0.0,0.141427
+Eastern Mississippi Embayment,3,3,0.0,0.0,0.0,0.31150636
+Eastern Paris Basin,29,29,0.0,1.0,1.0,-0.005999756
+Eastern Pennyroyal Plateau,6,6,0.0,0.0,0.0,0.24963074500000001
+Eastern Plain,3,2,0.0,1.0,0.0,0.18960938
+Eastern Prince Edward Island,1,1,0.0,0.0,0.0,-0.062998965
+Eastern San Gabriel Valley,13,11,4.0,2.0,8.0,0.052271727
+Eastern San Joaquin Basin,290,103,1.0,1.0,1.0,0.26045197
+Eastern Silurian-Devonian Aquifers,37,27,5.0,4.0,5.0,0.15407714
+Edwards Plateau,54,54,4.0,2.0,7.0,0.38296387
+El Cajon Valley,39,24,10.0,10.0,14.0,0.0050289915
+Equus Beds,1,1,0.0,0.0,0.0,0.26776704
+Escondido Valley,2,1,0.0,0.0,0.0,-0.072923282
+Espanola Basin,4,4,2.0,2.0,2.0,0.026975251500000005
+Eureka and Eel River and Mad River Plains,34,19,0.0,0.0,0.0,0.08151223499999999
+Forez Plain,2,2,0.0,0.0,0.0,0.099499895
+Fountain Creek Alluvial Aquifer,10,10,0.0,1.0,0.0,0.10858382999999999
+Frenchman Flat,4,4,4.0,3.0,4.0,0.03163086
+Geer Basin and Hesbaye Chalk Aquifer,10,10,0.0,0.0,0.0,0.18199768
+Gold Flat,1,1,1.0,1.0,1.0,0.010507813
+Goleta Basin,54,39,3.0,2.0,4.0,0.268681185
+Goshen Valley,7,7,4.0,4.0,4.0,0.5132812
+Grand Forks Aquifer,1,1,1.0,1.0,1.0,0.07354279
+Grande Terre Limestone Aquifer,5,5,3.0,1.0,3.0,0.069999695
+Grazer Feld,1,1,0.0,0.0,0.0,0.2915
+Great Plains Dakota Aquifer,2,2,0.0,0.0,0.0,0.021948238999999998
+Great Sand Hills North Aquifer,1,1,1.0,1.0,1.0,0.043045044
+Grouse Creek Valley,1,1,0.0,0.0,0.0,-0.03901459
+Half Moon Bay Coastal Terraces,3,1,0.0,0.0,0.0,0.1833374
+Hatfield Valley,3,3,0.0,0.0,0.0,0.172225
+Hawthorne Whiskey Flat,3,3,3.0,2.0,3.0,0.304646
+Heber Valley,7,7,0.0,0.0,0.0,0.27492675
+Hill Country,144,140,1.0,1.0,1.0,0.643671885
+Hollywood Basin,86,29,11.0,9.0,16.0,0.037032776
+Honey Lake Valley,11,11,0.0,0.0,0.0,0.09189728
+Houston-Galveston Area,55,55,0.0,0.0,2.0,0.17473668
+Illinoian Till Plain,2,2,0.0,0.0,0.0,0.18280456499999997
+Imperial Valley,12,9,4.0,1.0,9.0,0.0035797115000000008
+Indian Springs Valley,1,1,1.0,0.0,1.0,0.026975097
+Interlake Carbonate Rock Aquifers,15,15,0.0,0.0,0.0,0.77700007
+Interlake Carbonate Rock and Winnipeg Aquifers,7,7,0.0,0.0,0.0,0.47849998
+Intermediate Aquifer,14,12,2.0,1.0,4.0,0.120853125
+Iroquois Till Plains,3,3,0.0,0.0,0.0,0.08183594
+Irwin Basin,3,1,0.0,0.0,0.0,0.15179023
+Ivanpah Valley,3,3,3.0,0.0,3.0,0.10790039
+Jackson Hole Aquifer,10,6,0.0,0.0,0.0,0.26639587
+Juab Valley,9,9,0.0,1.0,0.0,0.4090415
+Kaikoura Plain,3,3,0.0,0.0,0.0,0.39719963
+Kaweah Basin,8,2,0.0,0.0,0.0,0.33276551
+Kazanlak Kettle,1,1,0.0,0.0,0.0,0.38600007
+Kings Basin,30,25,4.0,2.0,4.0,0.47426756999999997
+Kladno-Rakovnik Basin,1,1,0.0,0.0,0.0,-0.015999984
+Klamath River,1,1,0.0,0.0,0.0,0.40279296
+Klamath Valley,8,8,0.0,0.0,0.0,1.184375
+Kobeh Valley,1,1,1.0,1.0,1.0,0.026212158
+Kristianstad Plain,4,3,0.0,0.0,0.0,0.0532499325
+Lafayette Area,38,38,3.0,3.0,6.0,0.14607513
+Lahontan Valley,11,10,1.0,1.0,2.0,0.088391975
+Lajas Valley,1,1,0.0,0.0,0.0,0.13167343
+Landes Plain,33,31,1.0,0.0,3.0,-0.010501099
+Lannemezan Plateau,32,32,1.0,2.0,8.0,-0.0024979592
+Leibnitzer Feld,1,1,1.0,0.0,1.0,0.044000052
+Lida Valley,1,1,1.0,1.0,1.0,0.002746582
+Lipan Flats,1,1,0.0,0.0,0.0,1.4697461
+Little Lake Valley,6,1,0.0,0.0,0.0,-0.0168400575
+Livermore Valley,38,21,1.0,2.0,1.0,0.306246175
+Llagas Area,31,7,0.0,0.0,0.0,0.55366945
+Lobo Flat,2,2,1.0,2.0,1.0,0.9030997300000001
+Lom- Pleven Depression,9,9,0.0,0.0,0.0,0.2045002
+Long Island,40,38,5.0,3.0,9.0,0.059435959999999996
+Long Valley near Crowley Lake,3,3,0.0,0.0,0.0,0.10789917
+Lower Coastal Plain,1,1,0.0,0.0,0.0,0.2513086
+Lower Klamath Lake,4,4,0.0,0.0,0.0,0.362634285
+Lower Morovian Basin,7,7,0.0,0.0,0.0,-0.002999878
+Lower Mur Valley,1,1,0.0,0.0,0.0,0.103499986
+Lower Santa Ynez Valley,46,26,7.0,5.0,9.0,0.214578855
+Lower Waitaki South Coastal Canterbury Aquifer,5,5,0.0,0.0,0.0,0.09300003
+Lower Walker Basin,6,5,0.0,0.0,0.0,0.11567184
+Lund Subarea,1,1,1.0,1.0,1.0,0.07498169
+Lyonnais and South Dombes Miocene Aquifer System,14,14,0.0,0.0,0.0,0.048000715
+Madera Basin,2,2,1.0,1.0,1.0,1.23465815
+Malm Valangnian Aquifer,7,7,0.0,0.0,0.0,0.48499984
+Manetin Basin,1,1,0.0,0.0,0.0,0.30500013
+Marana-Casinca Plain,1,1,0.0,0.0,0.0,-0.002999115
+Maryland Western Shores,80,78,12.0,7.0,14.0,0.15582886
+Mason Valley,4,4,0.0,0.0,0.0,1.4078715
+Meacham Aquifer,1,1,0.0,0.0,0.0,0.14421043
+Merced Basin,74,56,1.0,1.0,1.0,0.529969935
+Mesilla Valley,44,29,7.0,7.0,7.0,0.390449375
+Mesilla-Conejos-Medanos Basin,6,6,3.0,4.0,3.0,0.10485839999999999
+Mexicali Valley,8,5,4.0,2.0,4.0,0.0166113285
+Michigan Basin,1,1,0.0,0.0,1.0,-0.022858886
+Middle Yellowstone Area,1,1,0.0,0.0,0.0,0.16337341
+Milford-Blackrock Subarea,13,13,11.0,11.0,11.0,0.26152343
+Milk River,1,1,0.0,1.0,0.0,0.05480347
+Mississippian-Silurian-Devonian Carbonates,4,4,0.0,0.0,0.0,0.22075317
+Mitchell Plateau,2,2,0.0,0.0,0.0,0.225401075
+Modesto Basin,81,34,0.0,0.0,0.0,0.29763734
+Mojave Basin,181,129,41.0,32.0,62.0,0.12954025
+Mons Sedimentary Basin,2,2,0.0,0.0,0.0,0.009500312499999997
+Mount Vernon Hill County,2,2,0.0,0.0,0.0,0.1181101985
+Mud Lake,1,1,1.0,1.0,1.0,0.07849121
+Muscatatuck Plateau and Dearborn Upland,1,1,0.0,0.0,0.0,1.0498841
+Nanaimo Lowlands,1,1,0.0,0.0,0.0,-0.06247101
+Napa Valley,14,4,0.0,0.0,0.0,0.15262847499999999
+New Hampshire Seacoast,1,1,0.0,0.0,0.0,0.001980896
+New Jersey Coastal Plain,31,26,1.0,2.0,3.0,0.080467224
+Newcastle Till Plain,34,33,0.0,0.0,1.0,0.178765255
+Niles Cone,243,92,2.0,3.0,4.0,0.19415756
+Norman Upland,1,1,0.0,0.0,0.0,0.73548126
+North American Basin,143,72,0.0,0.0,0.0,0.18150787
+North Carolina and Virginia Coastal Plain,44,37,9.0,9.0,11.0,0.038861694
+North Seeland Aquifer,1,1,0.0,0.0,0.0,-0.058500003
+North Yuba Basin,11,11,0.0,0.0,0.0,0.17419434
+Northcentral Piedmont Upland,12,12,2.0,0.0,2.0,0.136626582
+Northcentral Valley and Ridge,7,7,1.0,0.0,1.0,0.15941025
+Northeast Missouri Carbonates,7,7,0.0,0.0,0.0,0.1702295
+Northeastern Judith River,3,3,0.0,0.0,0.0,0.43488845
+Northern Allegheny Plateau,11,11,0.0,0.0,3.0,0.0915918
+Northern Aquitaine Basin,30,30,1.0,2.0,1.0,0.0217498775
+Northern Cambrian-Ordovician Aquifers,1,1,0.0,0.0,0.0,-0.030022888
+Northern Canterbury Plains,42,42,5.0,8.0,5.0,0.24625015500000003
+Northern Columbia River Basin,5,1,0.0,0.0,0.0,1.1244067
+Northern Colusa Basin,15,4,0.0,0.0,0.0,0.3645401
+Northern Culverden Basin,1,1,0.0,0.0,0.0,0.35294953
+Northern Guam Lens Aquifer,2,2,1.0,0.0,1.0,0.0252258295
+Northern Guarani Aquifer,1,1,0.0,0.0,0.0,0.44299927
+Northern Hickory Aquifer,27,27,0.0,0.0,0.0,0.3774951
+Northern High Plains,512,466,132.0,80.0,158.0,0.167563485
+Northern Kern Basin,8,8,1.0,1.0,1.0,0.7503418
+Northern Kettleman Plain,1,1,0.0,1.0,0.0,0.05303711
+Northern Paris Basin,15,15,0.0,0.0,0.0,0.0875
+Northern Piedmont Upland,14,14,1.0,0.0,1.0,0.131902088
+Northern Tule Lake,12,9,0.0,0.0,0.0,0.09563102600000001
+Northern Valley and Ridge,20,20,0.0,0.0,0.0,0.4978137
+Northern Vienna Basin,1,1,0.0,0.0,0.0,0.18649979
+Northwestern Basal Cretaceous Aquifer,9,9,2.0,2.0,2.0,0.11549997
+Odra Gate,1,1,0.0,0.0,0.0,0.021500016
+Ogden Valley,4,4,0.0,0.0,0.0,0.5458958300000001
+Orange County Coastal Plain,207,93,12.0,12.0,43.0,-0.018592529
+Otava and Blanice Quaternary Aquifer System,7,7,0.0,0.0,1.0,0.052000046
+Ozark Plateaus Aquifer System,18,18,2.0,2.0,2.0,0.45948608
+Pahvant Valley,34,33,20.0,18.0,20.0,0.40157227
+Pajaro Valley,14,12,0.0,0.0,1.0,0.0281201175
+Palo Verde Valley,1,1,0.0,0.0,0.0,-0.055168457
+Palouse Slope,1,1,0.0,0.0,0.0,0.11247192
+Paradise Valley in northern Nevada,2,2,1.0,1.0,1.0,0.2035193065
+Parowan Valley,8,8,4.0,4.0,4.0,0.6323071
+Paskapoo-Scollard,2,2,0.0,0.0,0.0,0.221833045
+Pearl and Chattahoochee Aquifer System,2,2,1.0,1.0,1.0,0.191720583
+Pecos Valley,13,13,2.0,2.0,2.0,0.38862306
+Peedee and Black Creek and Cape Fear Aquifers,5,5,0.0,0.0,0.0,0.32583138
+Petaluma Valley,72,23,1.0,4.0,3.0,0.17371414000000002
+Pilot Valley,1,1,0.0,0.0,0.0,-0.065837406
+Pilsen Basin,8,8,1.0,1.0,1.0,0.10500011249999999
+Pittsburg Plain,66,45,7.0,8.0,7.0,0.1051777425
+Pleasant Valley west of the San Joaquin Basin,2,2,2.0,0.0,2.0,0.20916748
+Poway Valley,2,2,0.0,0.0,0.0,-0.0336039725
+Presidio-Redford Bolson and Del Peso Valley,1,1,0.0,0.0,0.0,-0.08368923
+Promontory Mountains Area,1,1,0.0,0.0,0.0,-0.0798584
+Puerto Rico South Coast Aquifer System,12,12,0.0,0.0,0.0,0.8857495200000001
+Quinn River Valley in northern Nevada,1,1,0.0,0.0,0.0,0.766183
+Railroad Valley,2,2,2.0,2.0,2.0,0.06803955149999999
+Ribstone Creek and Northern Judith River Aquifer,2,2,1.0,1.0,1.0,0.20415115
+Riding Mountain Odanah Shale,1,1,0.0,0.0,0.0,0.40650025
+Rincon Valley,1,1,0.0,0.0,0.0,0.33976483
+Rio Grande Delta,31,31,0.0,0.0,0.0,0.07101746
+Riverside-Arlington Basin,66,20,5.0,2.0,17.0,-0.0244601445
+Roosevelt Valley and Uinta River Basin and Pelican Lake region,2,2,0.0,0.0,0.0,0.0335279495
+Roussillon Plain,4,3,0.0,0.0,0.0,-0.02824993
+Rush Valley,6,6,0.0,1.0,1.0,0.08656315
+Ryan Flat,1,1,0.0,1.0,0.0,0.04014718
+Salinas Valley,22,16,1.0,0.0,1.0,0.202308655
+Salt Lake Valley,17,17,1.0,1.0,1.0,0.067363285
+Salzburg Basin,2,2,0.0,0.0,0.0,0.0375000245
+San Agustin Plains,1,1,0.0,0.0,0.0,0.042236328
+San Antonio Creek Valley,12,12,1.0,3.0,1.0,0.0770417725
+San Bernardino Basin,24,11,5.0,5.0,5.0,2.6183081
+San Emidio Desert,1,1,1.0,0.0,1.0,0.12009277
+San Fernando Valley,58,32,11.0,8.0,14.0,0.083508303
+San Juan Valley,1,1,1.0,0.0,1.0,0.2145813
+San Luis Valley,96,94,30.0,28.0,37.0,0.133154785
+San Mateo Plain,89,36,0.0,0.0,0.0,0.25588012
+San Pedro Basin,22,20,7.0,4.0,11.0,0.0156210325
+San Ramon Valley,4,3,0.0,0.0,0.0,-0.019430542000000002
+San Timoteo Basin,14,14,5.0,3.0,5.0,0.38617431999999996
+Sandlands Aquifer,21,18,0.0,0.0,0.0,0.31549996
+Sanpete Valley,8,8,1.0,1.0,1.0,0.1444762415
+Santa Barbara and Foothill Basin,46,22,5.0,0.0,8.0,0.079092405
+Santa Clara Valley,548,199,0.0,2.0,1.0,0.21343841000000002
+Santa Clara-Calleguas Basin,71,31,9.0,7.0,13.0,0.16291565
+Santa Cruz Coastal Terraces,2,2,1.0,0.0,1.0,0.096697808
+Santa Maria Basin and Nipomo Valley,136,73,30.0,3.0,31.0,0.100889585
+Santa Maria Valley,1,1,0.0,0.0,1.0,-0.028041992
+Santa Monica Coastal Plain,86,31,22.0,11.0,22.0,0.15811402
+Santa Rosa Valley,249,82,0.0,0.0,0.0,0.17967926
+Scott Valley,7,4,0.0,0.0,0.0,0.15514283
+Scotts Valley,1,1,0.0,0.0,0.0,0.14142647
+Sea Island,36,33,2.0,1.0,2.0,0.032689515
+Sevier Desert,35,33,2.0,2.0,3.0,0.18958253
+Seymour-Blaine Aquifer System,94,94,3.0,3.0,5.0,0.49515045
+Simi Valley,14,5,3.0,3.0,4.0,0.22570313
+Skull Valley,2,2,0.0,1.0,0.0,0.034267188
+Smith River Plain,17,6,0.0,0.0,0.0,0.0025907136
+Smith Valley,7,7,0.0,0.0,1.0,0.856333
+Snake Valley,8,8,6.0,5.0,6.0,0.16276275499999998
+Socorro Basin,1,1,0.0,1.0,0.0,0.1475232
+Sofia Neogene Graben,9,9,0.0,0.0,0.0,0.19650039
+Solano Basin,188,81,4.0,6.0,5.0,0.15872437
+Sonoma Valley,4,3,0.0,0.0,0.0,0.015163726999999998
+South American Basin,65,32,0.0,0.0,0.0,0.14813323
+South Fork Pitt River Basin,7,7,0.0,0.0,0.0,0.2441449
+South Yuba Basin,7,3,0.0,0.0,0.0,0.72786254
+South-central High Plains,48,48,22.0,13.0,22.0,0.11353759699999999
+Southcentral Piedmont Upland,1,1,0.0,0.0,0.0,0.5867395
+Southeastern Allegheny Plateau,1,1,0.0,0.0,0.0,-0.02468872
+Southern Bohemian Tertiary and Cretaceous Sedimentary Aquifers,2,2,0.0,2.0,0.0,0.025591087499999998
+Southern Canterbury Plains,26,26,0.0,1.0,0.0,0.43682441
+Southern Carbonate Rock Aquifers,32,31,0.0,0.0,0.0,0.26924996
+Southern Colusa Basin,1,1,0.0,0.0,0.0,0.01767845
+Southern High Plains,170,170,98.0,57.0,103.0,0.225705565
+Southern Hills,19,19,0.0,0.0,0.0,0.1994873
+Southern Morongo Basin,29,27,16.0,12.0,19.0,0.12116211
+Southern Odanah Shale,29,29,0.0,1.0,0.0,0.233
+Southern Paris Basin,42,42,0.0,0.0,0.0,0.0407508855
+Southern San Gabriel Valley,14,9,0.0,0.0,0.0,0.14858978
+Southern San Juan Basin,3,3,1.0,1.0,1.0,0.36225587
+Southern St. Lawrence Lowlands,4,3,0.0,0.0,1.0,0.003276444
+Southern Tule Lake,1,1,0.0,0.0,0.0,0.37597045
+Southern Utah Valley,3,3,0.0,0.0,0.0,0.31760156
+Southern Vienna Basin,1,1,0.0,0.0,0.0,-0.017500306
+Southwestern Allegheny Plateau,6,6,2.0,1.0,2.0,0.078562315
+Southwestern Aquitaine Basin,3,3,0.0,0.0,0.0,0.17599945
+Southwestern Bohemian Cretaceous Basin,4,4,0.0,1.0,0.0,0.11999998
+Southwestern Chaco-Lower Parana Basin,1,1,0.0,0.0,0.0,0.08649902
+Southwestern Flatwoods,58,48,9.0,5.0,15.0,0.011734772000000001
+Spanish Springs Valley,1,1,0.0,0.0,0.0,0.30297107
+Spokane Valley-Rathdrum Prairie Aquifer,2,2,0.0,0.0,0.0,0.48577759
+Sprague Basin,4,4,0.0,0.0,0.0,0.29100708
+Steptoe Valley,1,1,0.0,0.0,0.0,-0.004876709
+Stockton Plateau,32,32,1.0,1.0,2.0,0.64152527
+Stone Cabin Valley,2,1,0.0,0.0,1.0,-0.00213623045
+Surprise Valley,3,3,0.0,0.0,1.0,-0.0009143066
+Swan Lake and Upper Klamath Lake Perimeter,7,7,0.0,0.0,1.0,0.1228344
+Tahoe Valley South Basin,9,4,0.0,0.0,0.0,0.13289276
+Temecula Valley,2,1,0.0,0.0,0.0,1.384624085
+Thau Lagoon and Coastal Karstic System,1,1,0.0,0.0,0.0,1.6610047
+Thousand Oaks and Russell Valley,9,9,2.0,2.0,2.0,0.039624024
+Tifton Upland,2,1,0.0,0.0,0.0,0.44874085249999995
+Tijuana-San Diego Basin,204,79,16.0,19.0,22.0,0.15773361
+Tipton Till Plain,3,3,0.0,0.0,0.0,0.12633957
+Toole Valley,15,15,2.0,4.0,3.0,0.057302248
+Tournaisis Region Carbonate Aquifers,26,26,0.0,0.0,0.0,0.16650084999999998
+Tracy Basin,164,40,4.0,3.0,4.0,0.0707138
+Transboundary Odanah Shale,9,8,0.0,0.0,0.0,0.2319519
+Trebon Basin,5,5,1.0,1.0,1.0,0.11199989
+Trinity Aquifer System,138,137,1.0,2.0,2.0,0.592833045
+Tualatin and Portland Basins,11,10,0.0,0.0,0.0,0.09616333
+Tulare Lake Basin,11,5,0.0,0.0,0.0,0.10896728
+Turlock Basin,67,38,1.0,0.0,1.0,0.4652771
+Ukiah Valley,11,4,0.0,0.0,0.0,-0.014500209
+Upper American and Auburn Basins,35,15,0.0,0.0,0.0,0.27051055
+Upper Arkansas River Basin,5,5,0.0,0.0,0.0,0.19812012
+Upper Beaverhead Basin,1,1,0.0,0.0,0.0,0.68137693
+Upper Calaveras Basin,2,1,0.0,0.0,0.0,0.430073845
+Upper Cosumnes Basin,1,1,0.0,0.0,0.0,-0.08397248
+Upper Deschutes Basin,1,1,0.0,0.0,0.0,0.7687012
+Upper Fresno Basin,2,2,0.0,0.0,0.0,0.06257106
+Upper Humboldt Basin,1,1,0.0,0.0,1.0,-0.010357666
+Upper Mokelumne Basin,41,23,0.0,0.0,0.0,0.24688812
+Upper Morovian Basin,12,12,0.0,0.0,1.0,0.004499959749999999
+Upper Poso Basin,3,3,0.0,0.0,1.0,0.39044923
+Upper Santa Ynez Valley,3,3,2.0,1.0,2.0,0.40218383
+Upper Thracian Plio-Quaternary Aquifer,3,3,0.0,0.0,0.0,0.023999786
+Upper Tuolumne Basin,5,2,0.0,0.0,0.0,0.028955841
+Upper Yuba Basin,15,10,0.0,0.0,0.0,0.7610855
+Utah Lake Valley,19,19,0.0,0.0,0.0,0.27462482
+Valle de Juarez and Hueco Bolson,4,4,1.0,2.0,1.0,0.06696897
+Victoria Area,81,80,0.0,0.0,1.0,0.15788819
+Vidalia Upland,4,3,0.0,0.0,0.0,0.1695440715
+Vina Basin,56,18,0.0,0.0,0.0,0.393496705
+Volcanic Rift Zone,27,26,7.0,15.0,7.0,0.083210446
+Wah Wah Valley,2,2,1.0,1.0,1.0,0.24994140374999999
+Waipara Alluvial Basin,14,14,0.0,0.0,0.0,1.01297317
+West Coast Basin,307,173,67.0,52.0,110.0,0.009143067
+Western Allegheny Plateau,3,3,0.0,0.0,0.0,0.11125183
+Western Armorican Massif,6,6,0.0,0.0,0.0,-0.01349964185
+Western C Aquifer,2,2,1.0,1.0,1.0,-0.035269773
+Western Cambrian-Ordovician Aquifers,3,3,0.0,0.0,0.0,0.4488182
+Western Carrizo-Wilcox,94,93,8.0,6.0,9.0,0.37658112499999996
+Western Champlain Valley Lowlands,1,1,0.0,0.0,1.0,-0.019506836
+Western Mississippi Embayment,22,22,3.0,1.0,3.0,0.25222167
+Western Outer Bluegrass,28,25,0.0,0.0,0.0,0.473582445
+Western Paris Basin,40,40,1.0,2.0,1.0,0.055751801000000004
+Western Prince Edward Island,2,2,0.0,0.0,0.0,-0.0002500534999999998
+Western San Gabriel Valley,13,7,4.0,3.0,4.0,0.053339843
+Westside Basin,1,1,0.0,0.0,0.0,5.1864796
+Wet Mountain Valley,9,9,0.0,1.0,0.0,0.16047744
+Wiggertal Valley,1,1,0.0,0.0,0.0,0.075
+Wild Horse and Michigan Flats,2,2,0.0,1.0,0.0,0.14251099
+Williston Basin,17,17,3.0,3.0,3.0,0.06903744
+Winkler Alluvial Aquifer,16,14,0.0,0.0,0.0,0.155249885
+Ygnacio Valley,10,9,0.0,0.0,0.0,0.2343912
+Yolo Basin,134,39,0.0,0.0,0.0,0.288493335
+Yucaipa Basin,10,8,7.0,1.0,7.0,0.717880845
+Yucca Flat,1,1,1.0,0.0,1.0,0.12695312
+Yuma Basin,3,3,0.0,0.0,0.0,-0.022250671

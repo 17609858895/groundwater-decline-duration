@@ -1,0 +1,5 @@
+part,treatment,lead,controls,position,effect,se,ci_lo,ci_hi,n,shrink_weight_treatment,base_rate
+main,water year t+1 (Oct t - Sep t+1),1,own history + water-year antecedents + decade,inside,0.0803914359806296,0.0058528372334669,0.0689198750030344,0.0918629969582248,548455,0.0,0.3958775104612047
+main,calendar year t+1,1,own history + water-year antecedents + decade,inside,0.0856800848261119,0.0068293218229522,0.0722946140531255,0.0990655555990983,548455,0.0,0.3958775104612047
+main,cold half-year of t+1 (joint),1,own history + water-year antecedents + decade,inside,0.0439410697253474,0.0061186466109015,0.0319485223679803,0.0559336170827144,548455,,0.3958775104612047
+main,warm half-year of t+1 (joint),1,own history + water-year antecedents + decade,inside,0.0572256736639969,0.0061279540746423,0.0452148836776979,0.069236463650296,548455,,0.3958775104612047

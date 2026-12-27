@@ -1,0 +1,19 @@
+quantity,formal_model,anchored_variant
+wells in decline,12323.0,12323.0
+median P(still declining after 10 yr),0.1452639027015265,0.1848898757533019
+share with P10 > 0.5,0.1929724904649842,0.19337823581919988
+share with 90% bound >= 5 yr,0.19832832914063134,0.14988233384727745
+share with 90% bound >= 10 yr,0.029213665503529985,0.01752819930211799
+top 10 aquifer systems hold,0.6110619469026549,0.5713443396226415
+top 20 aquifer systems hold,0.736283185840708,0.7028301886792453
+aquifer systems holding half,6.0,7.0
+aquifer systems with certified wells,180.0,177.0
+"share with 90% bound >= 5 yr, California",0.2280334728033473,0.16248256624825663
+"share with 90% bound >= 5 yr, Texas",0.15411931818181818,0.109375
+"share with 90% bound >= 5 yr, Other USA",0.22727272727272727,0.18361836183618363
+"share with 90% bound >= 5 yr, Other countries",0.05712409717662508,0.07879185817465528
+Spearman correlation of P10 between the two models,0.9228542149556521,
+wells certified by both / by either,0.5916172106824926,
+share of formal-model certified wells also certified by the anchored variant,0.6526186579378068,
+top-10 aquifer systems in common,8.0,
+Spearman correlation of certified wells per aquifer system,0.840513559289833,

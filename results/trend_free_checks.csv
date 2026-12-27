@@ -1,0 +1,565 @@
+set,series,rep,what,group,value,n
+training,observed,0,median annual values per well,all,16.0,126295
+training,observed,0,trend above zero in year 10,all,0.7663922793074085,10569
+training,observed,0,trend above 0.1 in year 10,all,0.5312706973223579,10569
+training,observed,0,level at the end deeper than in year 10,all,0.5199253383107793,10715
+training,observed,0,trend above zero in year 10,Northern High Plains,0.7487579843860894,1409
+training,observed,0,trend above zero in year 10,Central High Plains,0.9485981308411215,428
+training,observed,0,trend above zero in year 10,Southern High Plains,0.9106145251396648,1074
+training,observed,0,trend above zero in year 10,Santa Clara-Calleguas Basin,0.9,10
+training,observed,0,trend above zero in year 10,Eastern San Joaquin Basin,0.7142857142857143,7
+training,observed,0,trend above zero in year 10,Central Basin,0.8976833976833977,518
+training,observed,0,share of net deepening,<5 yr,0.11858617514371872,82540
+training,observed,0,share of declines,<5 yr,0.6245082016827068,82540
+training,observed,0,median net deepening,<5 yr,0.11277580261230469,82540
+training,observed,0,share of net deepening,5-9 yr,0.4211075007915497,36033
+training,observed,0,share of declines,5-9 yr,0.2726302887234429,36033
+training,observed,0,median net deepening,5-9 yr,0.7315201759338379,36033
+training,observed,0,share of net deepening,>=10 yr,0.4603063464164734,13595
+training,observed,0,share of declines,>=10 yr,0.10286150959385025,13595
+training,observed,0,median net deepening,>=10 yr,2.072641372680664,13595
+training,observed,0,median trend by elapsed time,0-3 yr,0.1859717220067978,475682
+training,observed,0,median trend by elapsed time,4-10 yr,0.07147522270679474,241121
+training,observed,0,median trend by elapsed time,>10 yr,0.11231841892004013,62734
+training,observed,0,median trend two years after onset,<5 yr,0.1310618370771408,82540
+training,observed,0,median trend two years after onset,>=10 yr,0.1890171617269516,13595
+training,observed,0,not reversed after 5 yr,California,0.425848859154021,45386
+training,observed,0,not reversed after 10 yr,California,0.22350471389234064,45386
+training,observed,0,not reversed after 5 yr,Other USA,0.45376374958735555,52966
+training,observed,0,not reversed after 10 yr,Other USA,0.16955632831381787,52966
+training,observed,0,not reversed after 5 yr,Other countries,0.32573259313396846,12013
+training,observed,0,not reversed after 10 yr,Other countries,0.1285662142727758,12013
+training,observed,0,not reversed after 5 yr,Texas,0.503088430889123,21803
+training,observed,0,not reversed after 10 yr,Texas,0.2736354174968463,21803
+training,observed,0,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7330405377987778,975
+training,observed,0,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.43672554542527364,1719
+training,observed,0,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.21532619087639593,2013
+training,observed,0,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.11613093131278873,1338
+training,observed,0,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.0990961192206532,944
+training,observed,0,"level regained within 10 yr, >=10 yr","all, by classes, lower limit",0.27497751068967585,6989
+training,observed,0,"level regained within 10 yr, >=10 yr","all, by classes, upper limit",0.33929190777772544,6989
+training,observed,0,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9053038167282351,16593
+training,observed,0,"level regained within 10 yr, <5 yr",loss 1-2 m,0.8173380172408715,15084
+training,observed,0,"level regained within 10 yr, <5 yr",loss 2-4 m,0.771669327819588,7540
+training,observed,0,"level regained within 10 yr, <5 yr",loss 4-8 m,0.725735297666199,3079
+training,observed,0,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.6654432636022198,1216
+training,trend-free,1,trend above zero in year 10,all,0.6944953008665934,8193
+training,trend-free,1,trend above 0.1 in year 10,all,0.38374221896741123,8193
+training,trend-free,1,level at the end deeper than in year 10,all,0.29859019158934813,8299
+training,trend-free,1,trend above zero in year 10,Northern High Plains,0.7040229885057471,1740
+training,trend-free,1,trend above zero in year 10,Central High Plains,0.7808988764044944,178
+training,trend-free,1,trend above zero in year 10,Southern High Plains,0.7713097713097713,481
+training,trend-free,1,trend above zero in year 10,Santa Clara-Calleguas Basin,0.7142857142857143,7
+training,trend-free,1,trend above zero in year 10,Eastern San Joaquin Basin,0.782608695652174,23
+training,trend-free,1,trend above zero in year 10,Central Basin,0.7065217391304348,92
+training,trend-free,1,share of net deepening,<5 yr,0.11050289124250412,91251
+training,trend-free,1,share of declines,<5 yr,0.6443369580567716,91251
+training,trend-free,1,median net deepening,<5 yr,0.07633662223815918,91251
+training,trend-free,1,share of net deepening,5-9 yr,0.6044389009475708,39382
+training,trend-free,1,share of declines,5-9 yr,0.27808219178082194,39382
+training,trend-free,1,median net deepening,5-9 yr,0.5642184019088745,39382
+training,trend-free,1,share of net deepening,>=10 yr,0.2850582003593445,10987
+training,trend-free,1,share of declines,>=10 yr,0.07758085016240644,10987
+training,trend-free,1,median net deepening,>=10 yr,0.8779643774032593,10987
+training,trend-free,1,median trend by elapsed time,0-3 yr,0.17531722784042358,510148
+training,trend-free,1,median trend by elapsed time,4-10 yr,0.024397192522883415,234108
+training,trend-free,1,median trend by elapsed time,>10 yr,0.014307762496173382,37946
+training,trend-free,1,median trend two years after onset,<5 yr,0.11819680035114288,91251
+training,trend-free,1,median trend two years after onset,>=10 yr,0.1444731205701828,10987
+training,trend-free,1,not reversed after 5 yr,California,0.4144472610029195,42088
+training,trend-free,1,not reversed after 10 yr,California,0.15105678563316,42088
+training,trend-free,1,not reversed after 5 yr,Other USA,0.42598767777981394,59029
+training,trend-free,1,not reversed after 10 yr,Other USA,0.15514402362633048,59029
+training,trend-free,1,not reversed after 5 yr,Other countries,0.3906455054792782,11591
+training,trend-free,1,not reversed after 10 yr,Other countries,0.1507891342935543,11591
+training,trend-free,1,not reversed after 5 yr,Texas,0.37199791073833377,28912
+training,trend-free,1,not reversed after 10 yr,Texas,0.11046826220617481,28912
+training,trend-free,1,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7324150779138339,1288
+training,trend-free,1,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.4975568268370786,2165
+training,trend-free,1,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.3087408632563695,1881
+training,trend-free,1,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.19709395068867097,1002
+training,trend-free,1,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.19644163667416026,522
+training,trend-free,1,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9217642412309147,18353
+training,trend-free,1,"level regained within 10 yr, <5 yr",loss 1-2 m,0.8513873545139976,16462
+training,trend-free,1,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8137365348267311,8649
+training,trend-free,1,"level regained within 10 yr, <5 yr",loss 4-8 m,0.7927983453760034,3509
+training,trend-free,1,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7460033499144323,1280
+training,"trend-free, weighted to the observed losses",1,"level regained within 10 yr, >=10 yr",all,0.3777440055910498,6858
+training,observed,0,"level regained within 10 yr, >=10 yr","all, by classes",0.3073153930197234,6989
+training,"trend-free, weighted to the observed losses",1,"level regained within 10 yr, <5 yr",all,0.8646097757339567,48253
+training,observed,0,"level regained within 10 yr, <5 yr","all, by classes",0.8322425446967993,43512
+training,trend-free,2,trend above zero in year 10,all,0.6867395083188478,8054
+training,trend-free,2,trend above 0.1 in year 10,all,0.3840327787434815,8054
+training,trend-free,2,level at the end deeper than in year 10,all,0.2856618097220522,8167
+training,trend-free,2,trend above zero in year 10,Northern High Plains,0.7015985790408525,1689
+training,trend-free,2,trend above zero in year 10,Central High Plains,0.7288135593220338,177
+training,trend-free,2,trend above zero in year 10,Southern High Plains,0.7437858508604207,523
+training,trend-free,2,trend above zero in year 10,Santa Clara-Calleguas Basin,0.8888888888888888,9
+training,trend-free,2,trend above zero in year 10,Eastern San Joaquin Basin,0.625,32
+training,trend-free,2,trend above zero in year 10,Central Basin,0.6136363636363636,88
+training,trend-free,2,share of net deepening,<5 yr,0.11369379609823227,90553
+training,trend-free,2,share of declines,<5 yr,0.6420832446997092,90553
+training,trend-free,2,median net deepening,<5 yr,0.0749291181564331,90553
+training,trend-free,2,share of net deepening,5-9 yr,0.6003685593605042,39590
+training,trend-free,2,share of declines,5-9 yr,0.28072041409629156,39590
+training,trend-free,2,median net deepening,5-9 yr,0.5666354894638062,39590
+training,trend-free,2,share of net deepening,>=10 yr,0.28593769669532776,10887
+training,trend-free,2,share of declines,>=10 yr,0.07719634120399915,10887
+training,trend-free,2,median net deepening,>=10 yr,0.902076244354248,10887
+training,trend-free,2,median trend by elapsed time,0-3 yr,0.17567098140716553,508393
+training,trend-free,2,median trend by elapsed time,4-10 yr,0.025119628757238388,234199
+training,trend-free,2,median trend by elapsed time,>10 yr,0.014286099001765251,37080
+training,trend-free,2,median trend two years after onset,<5 yr,0.11908161640167236,90553
+training,trend-free,2,median trend two years after onset,>=10 yr,0.14581479132175446,10887
+training,trend-free,2,not reversed after 5 yr,California,0.4155199329056674,41965
+training,trend-free,2,not reversed after 10 yr,California,0.1507265900932138,41965
+training,trend-free,2,not reversed after 5 yr,Other USA,0.4283472111765136,58861
+training,trend-free,2,not reversed after 10 yr,Other USA,0.152905103267382,58861
+training,trend-free,2,not reversed after 5 yr,Other countries,0.38496879083619595,11461
+training,trend-free,2,not reversed after 10 yr,Other countries,0.14001516757008578,11461
+training,trend-free,2,not reversed after 5 yr,Texas,0.3795590547369724,28743
+training,trend-free,2,not reversed after 10 yr,Texas,0.11803837738919114,28743
+training,trend-free,2,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7605136494378795,1234
+training,trend-free,2,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.49575630440535234,2167
+training,trend-free,2,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.29536332898564366,1967
+training,trend-free,2,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.19587734515270439,926
+training,trend-free,2,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.22983655704229533,524
+training,trend-free,2,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9231526350816794,18267
+training,trend-free,2,"level regained within 10 yr, <5 yr",loss 1-2 m,0.8551613033430399,16466
+training,trend-free,2,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8156414116786506,8418
+training,trend-free,2,"level regained within 10 yr, <5 yr",loss 4-8 m,0.7807378105179421,3349
+training,trend-free,2,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7694061484389355,1338
+training,"trend-free, weighted to the observed losses",2,"level regained within 10 yr, >=10 yr",all,0.38164571102948625,6818
+training,"trend-free, weighted to the observed losses",2,"level regained within 10 yr, <5 yr",all,0.8665781994089041,47838
+training,trend-free,3,trend above zero in year 10,all,0.6993978124615952,8137
+training,trend-free,3,trend above 0.1 in year 10,all,0.3892097824751137,8137
+training,trend-free,3,level at the end deeper than in year 10,all,0.28836588620647824,8243
+training,trend-free,3,trend above zero in year 10,Northern High Plains,0.7016806722689075,1666
+training,trend-free,3,trend above zero in year 10,Central High Plains,0.8054298642533937,221
+training,trend-free,3,trend above zero in year 10,Southern High Plains,0.7783882783882784,546
+training,trend-free,3,trend above zero in year 10,Santa Clara-Calleguas Basin,0.5,6
+training,trend-free,3,trend above zero in year 10,Eastern San Joaquin Basin,0.5925925925925926,27
+training,trend-free,3,trend above zero in year 10,Central Basin,0.6363636363636364,88
+training,trend-free,3,share of net deepening,<5 yr,0.10951817035675049,90857
+training,trend-free,3,share of declines,<5 yr,0.6433811553767933,90857
+training,trend-free,3,median net deepening,<5 yr,0.0767512321472168,90857
+training,trend-free,3,share of net deepening,5-9 yr,0.6084929704666138,39429
+training,trend-free,3,share of declines,5-9 yr,0.2792066167202481,39429
+training,trend-free,3,median net deepening,5-9 yr,0.567855179309845,39429
+training,trend-free,3,share of net deepening,>=10 yr,0.28198885917663574,10932
+training,trend-free,3,share of declines,>=10 yr,0.07741222790295854,10932
+training,trend-free,3,median net deepening,>=10 yr,0.9370882511138916,10932
+training,trend-free,3,median trend by elapsed time,0-3 yr,0.17583253979682922,508943
+training,trend-free,3,median trend by elapsed time,4-10 yr,0.02602207660675049,234075
+training,trend-free,3,median trend by elapsed time,>10 yr,0.014733809977769852,36791
+training,trend-free,3,median trend two years after onset,<5 yr,0.11712414026260376,90857
+training,trend-free,3,median trend two years after onset,>=10 yr,0.15029405057430267,10932
+training,trend-free,3,not reversed after 5 yr,California,0.4202014677909021,41883
+training,trend-free,3,not reversed after 10 yr,California,0.14937552042416813,41883
+training,trend-free,3,not reversed after 5 yr,Other USA,0.42302601199722145,59025
+training,trend-free,3,not reversed after 10 yr,Other USA,0.15401618756715124,59025
+training,trend-free,3,not reversed after 5 yr,Other countries,0.38004076276057963,11524
+training,trend-free,3,not reversed after 10 yr,Other countries,0.1469688525599001,11524
+training,trend-free,3,not reversed after 5 yr,Texas,0.37683162532311953,28786
+training,trend-free,3,not reversed after 10 yr,Texas,0.11642667765189435,28786
+training,trend-free,3,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7377644529038482,1234
+training,trend-free,3,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.4796226038018161,2100
+training,trend-free,3,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.31532342250011336,1876
+training,trend-free,3,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.21517128672815744,1075
+training,trend-free,3,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.141790575213401,474
+training,trend-free,3,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9207335364784396,18462
+training,trend-free,3,"level regained within 10 yr, <5 yr",loss 1-2 m,0.849314227498093,16640
+training,trend-free,3,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8096836072898248,8576
+training,trend-free,3,"level regained within 10 yr, <5 yr",loss 4-8 m,0.7937119696707045,3425
+training,trend-free,3,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7699301861773464,1277
+training,"trend-free, weighted to the observed losses",3,"level regained within 10 yr, >=10 yr",all,0.37205424690986216,6759
+training,"trend-free, weighted to the observed losses",3,"level regained within 10 yr, <5 yr",all,0.8635290503387804,48380
+training,trend-free,4,trend above zero in year 10,all,0.7034136791875688,8173
+training,trend-free,4,trend above 0.1 in year 10,all,0.38174476936253515,8173
+training,trend-free,4,level at the end deeper than in year 10,all,0.2909441233140655,8304
+training,trend-free,4,trend above zero in year 10,Northern High Plains,0.6965026674570243,1687
+training,trend-free,4,trend above zero in year 10,Central High Plains,0.7451923076923077,208
+training,trend-free,4,trend above zero in year 10,Southern High Plains,0.7846441947565543,534
+training,trend-free,4,trend above zero in year 10,Santa Clara-Calleguas Basin,0.8333333333333334,6
+training,trend-free,4,trend above zero in year 10,Eastern San Joaquin Basin,0.6666666666666666,36
+training,trend-free,4,trend above zero in year 10,Central Basin,0.6794871794871795,78
+training,trend-free,4,share of net deepening,<5 yr,0.11607737094163895,91026
+training,trend-free,4,share of declines,<5 yr,0.6438392983448861,91026
+training,trend-free,4,median net deepening,<5 yr,0.07760494947433472,91026
+training,trend-free,4,share of net deepening,5-9 yr,0.5945482850074768,39253
+training,trend-free,4,share of declines,5-9 yr,0.2776418163813835,39253
+training,trend-free,4,median net deepening,5-9 yr,0.5701498985290527,39253
+training,trend-free,4,share of net deepening,>=10 yr,0.2893742322921753,11101
+training,trend-free,4,share of declines,>=10 yr,0.07851888527373037,11101
+training,trend-free,4,median net deepening,>=10 yr,0.9011521339416504,11101
+training,trend-free,4,median trend by elapsed time,0-3 yr,0.17561614513397217,509439
+training,trend-free,4,median trend by elapsed time,4-10 yr,0.025417150929570198,234979
+training,trend-free,4,median trend by elapsed time,>10 yr,0.014424409717321396,36935
+training,trend-free,4,median trend two years after onset,<5 yr,0.11810171604156494,91026
+training,trend-free,4,median trend two years after onset,>=10 yr,0.14629146456718445,11101
+training,trend-free,4,not reversed after 5 yr,California,0.4144395496094128,42059
+training,trend-free,4,not reversed after 10 yr,California,0.14782354830199188,42059
+training,trend-free,4,not reversed after 5 yr,Other USA,0.43093588617931483,58964
+training,trend-free,4,not reversed after 10 yr,Other USA,0.1545444122341472,58964
+training,trend-free,4,not reversed after 5 yr,Other countries,0.38052016141050954,11561
+training,trend-free,4,not reversed after 10 yr,Other countries,0.1414603600150243,11561
+training,trend-free,4,not reversed after 5 yr,Texas,0.37837122784792027,28796
+training,trend-free,4,not reversed after 10 yr,Texas,0.12062391001839712,28796
+training,trend-free,4,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7728532746546146,1333
+training,trend-free,4,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.4626380189353515,2166
+training,trend-free,4,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.3099537480189758,1917
+training,trend-free,4,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.2184054892887134,1024
+training,trend-free,4,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.15883465328572277,522
+training,trend-free,4,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.919136699310365,18240
+training,trend-free,4,"level regained within 10 yr, <5 yr",loss 1-2 m,0.8479780472295521,16434
+training,trend-free,4,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8220968157032607,8615
+training,trend-free,4,"level regained within 10 yr, <5 yr",loss 4-8 m,0.7735811940897396,3437
+training,trend-free,4,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7701053851742263,1348
+training,"trend-free, weighted to the observed losses",4,"level regained within 10 yr, >=10 yr",all,0.37414652303195556,6962
+training,"trend-free, weighted to the observed losses",4,"level regained within 10 yr, <5 yr",all,0.8631883331367027,48074
+training,trend-free,5,trend above zero in year 10,all,0.696767826301505,8106
+training,trend-free,5,trend above 0.1 in year 10,all,0.39427584505304714,8106
+training,trend-free,5,level at the end deeper than in year 10,all,0.2949012958701708,8257
+training,trend-free,5,trend above zero in year 10,Northern High Plains,0.6972136222910217,1615
+training,trend-free,5,trend above zero in year 10,Central High Plains,0.8020833333333334,192
+training,trend-free,5,trend above zero in year 10,Southern High Plains,0.7758318739054291,571
+training,trend-free,5,trend above zero in year 10,Santa Clara-Calleguas Basin,0.5,6
+training,trend-free,5,trend above zero in year 10,Eastern San Joaquin Basin,0.6923076923076923,26
+training,trend-free,5,trend above zero in year 10,Central Basin,0.6097560975609756,82
+training,trend-free,5,share of net deepening,<5 yr,0.1179862767457962,90895
+training,trend-free,5,share of declines,<5 yr,0.6438189274760768,90895
+training,trend-free,5,median net deepening,<5 yr,0.0784522294998169,90895
+training,trend-free,5,share of net deepening,5-9 yr,0.5892656445503235,39275
+training,trend-free,5,share of declines,5-9 yr,0.27818899143652476,39275
+training,trend-free,5,median net deepening,5-9 yr,0.5730419158935547,39275
+training,trend-free,5,share of net deepening,>=10 yr,0.29274797439575195,11011
+training,trend-free,5,share of declines,>=10 yr,0.07799208108739844,11011
+training,trend-free,5,median net deepening,>=10 yr,0.9134466648101807,11011
+training,trend-free,5,median trend by elapsed time,0-3 yr,0.17535710334777832,508514
+training,trend-free,5,median trend by elapsed time,4-10 yr,0.025399567559361458,233966
+training,trend-free,5,median trend by elapsed time,>10 yr,0.016489334404468536,37577
+training,trend-free,5,median trend two years after onset,<5 yr,0.11839960515499115,90895
+training,trend-free,5,median trend two years after onset,>=10 yr,0.14646536111831665,11011
+training,trend-free,5,not reversed after 5 yr,California,0.41425100987579483,41933
+training,trend-free,5,not reversed after 10 yr,California,0.1518252146847618,41933
+training,trend-free,5,not reversed after 5 yr,Other USA,0.4242547169182087,59023
+training,trend-free,5,not reversed after 10 yr,Other USA,0.1525272097978711,59023
+training,trend-free,5,not reversed after 5 yr,Other countries,0.38015686681658584,11431
+training,trend-free,5,not reversed after 10 yr,Other countries,0.14302059386952667,11431
+training,trend-free,5,not reversed after 5 yr,Texas,0.3798952606514317,28794
+training,trend-free,5,not reversed after 10 yr,Texas,0.1227286033081713,28794
+training,trend-free,5,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7403965524943743,1325
+training,trend-free,5,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.46623632562726114,2072
+training,trend-free,5,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.30988923848265126,1874
+training,trend-free,5,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.21627478919688903,988
+training,trend-free,5,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.20128913100020396,546
+training,trend-free,5,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9219855215258979,18191
+training,trend-free,5,"level regained within 10 yr, <5 yr",loss 1-2 m,0.847954342240643,16659
+training,trend-free,5,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8174414948961473,8599
+training,trend-free,5,"level regained within 10 yr, <5 yr",loss 4-8 m,0.7929338223912312,3505
+training,trend-free,5,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7393005558895913,1338
+training,"trend-free, weighted to the observed losses",5,"level regained within 10 yr, >=10 yr",all,0.37581149336249586,6805
+training,"trend-free, weighted to the observed losses",5,"level regained within 10 yr, <5 yr",all,0.863968345368137,48292
+external,observed,0,median annual values per well,all,16.0,35554
+external,observed,0,trend above zero in year 10,all,0.7466281310211946,1038
+external,observed,0,trend above 0.1 in year 10,all,0.4508670520231214,1038
+external,observed,0,level at the end deeper than in year 10,all,0.4633911368015414,1038
+external,observed,0,share of net deepening,<5 yr,-0.165827676653862,22122
+external,observed,0,share of declines,<5 yr,0.6779235106643785,22122
+external,observed,0,median net deepening,<5 yr,-0.07238081097602844,22122
+external,observed,0,share of net deepening,5-9 yr,0.8821492195129395,9119
+external,observed,0,share of declines,5-9 yr,0.27944962000490314,9119
+external,observed,0,median net deepening,5-9 yr,0.7374998331069946,9119
+external,observed,0,share of net deepening,>=10 yr,0.2836783528327942,1391
+external,observed,0,share of declines,>=10 yr,0.04262686933071831,1391
+external,observed,0,median net deepening,>=10 yr,1.274999976158142,1391
+external,observed,0,median trend by elapsed time,0-3 yr,0.22203674912452698,117103
+external,observed,0,median trend by elapsed time,4-10 yr,0.053944703191518784,46105
+external,observed,0,median trend by elapsed time,>10 yr,0.04680008068680763,4253
+external,observed,0,median trend two years after onset,<5 yr,0.13233336806297302,22122
+external,observed,0,median trend two years after onset,>=10 yr,0.1608334332704544,1391
+external,observed,0,not reversed after 5 yr,AUS,0.47110254019836384,9090
+external,observed,0,not reversed after 10 yr,AUS,0.16457846760293776,9090
+external,observed,0,not reversed after 5 yr,CHL,0.5178391363464477,1074
+external,observed,0,not reversed after 10 yr,CHL,0.2598648144683231,1074
+external,observed,0,not reversed after 5 yr,CUB,0.27606447329441103,658
+external,observed,0,not reversed after 10 yr,CUB,0.08891546053670003,658
+external,observed,0,not reversed after 5 yr,ESP,0.408655992890804,2829
+external,observed,0,not reversed after 10 yr,ESP,0.1469848850406883,2829
+external,observed,0,not reversed after 5 yr,IND,0.2178317314946805,14878
+external,observed,0,not reversed after 10 yr,IND,0.02883351535052047,14878
+external,observed,0,not reversed after 5 yr,JAM,0.4611681252403334,589
+external,observed,0,not reversed after 10 yr,JAM,0.17343629640827915,589
+external,observed,0,not reversed after 5 yr,MEX,0.3875516070442461,920
+external,observed,0,not reversed after 10 yr,MEX,0.19365393524185262,920
+external,observed,0,not reversed after 5 yr,NLD,0.5341808758377522,210
+external,observed,0,not reversed after 10 yr,NLD,0.33647772221190647,210
+external,observed,0,not reversed after 5 yr,PRT,0.3963535113931784,533
+external,observed,0,not reversed after 10 yr,PRT,0.1595404935060462,533
+external,observed,0,not reversed after 5 yr,TWN,0.7981038530048634,231
+external,observed,0,not reversed after 10 yr,TWN,0.7232115971940836,231
+external,observed,0,not reversed after 5 yr,ZAF,0.4609876067267713,1005
+external,observed,0,not reversed after 10 yr,ZAF,0.21444282462135783,1005
+external,observed,0,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7824630541871921,58
+external,observed,0,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.4168170940829644,147
+external,observed,0,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.3322686025408348,116
+external,observed,0,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.4070516325342025,101
+external,observed,0,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.238411958252014,102
+external,observed,0,"level regained within 10 yr, >=10 yr","all, by classes, lower limit",0.3140144935017447,524
+external,observed,0,"level regained within 10 yr, >=10 yr","all, by classes, upper limit",0.504952858235471,524
+external,observed,0,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.946620209038947,3199
+external,observed,0,"level regained within 10 yr, <5 yr",loss 1-2 m,0.9182824596784858,4477
+external,observed,0,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8693122354128773,3649
+external,observed,0,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8570665153967458,1664
+external,observed,0,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.760445669645768,645
+external,trend-free,1,trend above zero in year 10,all,0.6736318407960199,1005
+external,trend-free,1,trend above 0.1 in year 10,all,0.3482587064676617,1005
+external,trend-free,1,level at the end deeper than in year 10,all,0.34328358208955223,1005
+external,trend-free,1,share of net deepening,<5 yr,0.12112832814455032,26379
+external,trend-free,1,share of declines,<5 yr,0.7247177120250556,26379
+external,trend-free,1,median net deepening,<5 yr,0.025803521275520325,26379
+external,trend-free,1,share of net deepening,5-9 yr,0.6910301446914673,8585
+external,trend-free,1,share of declines,5-9 yr,0.23585812797054864,8585
+external,trend-free,1,median net deepening,5-9 yr,0.666760265827179,8585
+external,trend-free,1,share of net deepening,>=10 yr,0.1878415048122406,1435
+external,trend-free,1,share of declines,>=10 yr,0.03942416000439573,1435
+external,trend-free,1,median net deepening,>=10 yr,0.8456428050994873,1435
+external,trend-free,1,median trend by elapsed time,0-3 yr,0.20400837063789368,128558
+external,trend-free,1,median trend by elapsed time,4-10 yr,0.02414458617568016,44878
+external,trend-free,1,median trend by elapsed time,>10 yr,0.013656126335263252,3428
+external,trend-free,1,median trend two years after onset,<5 yr,0.12661966681480408,26379
+external,trend-free,1,median trend two years after onset,>=10 yr,0.13349604606628418,1435
+external,trend-free,1,not reversed after 5 yr,AUS,0.44602185413787493,10432
+external,trend-free,1,not reversed after 10 yr,AUS,0.18380317552055192,10432
+external,trend-free,1,not reversed after 5 yr,CHL,0.2972038230882168,1144
+external,trend-free,1,not reversed after 10 yr,CHL,0.06233263659602319,1144
+external,trend-free,1,not reversed after 5 yr,CUB,0.3272809538500943,633
+external,trend-free,1,not reversed after 10 yr,CUB,0.10648960484137486,633
+external,trend-free,1,not reversed after 5 yr,ESP,0.34038801212868497,3049
+external,trend-free,1,not reversed after 10 yr,ESP,0.09990811889147969,3049
+external,trend-free,1,not reversed after 5 yr,IND,0.24771750189644304,16594
+external,trend-free,1,not reversed after 10 yr,IND,0.038829424538863906,16594
+external,trend-free,1,not reversed after 5 yr,JAM,0.3565064042903335,645
+external,trend-free,1,not reversed after 10 yr,JAM,0.09847775952830497,645
+external,trend-free,1,not reversed after 5 yr,KOR,0.4409636759130467,200
+external,trend-free,1,not reversed after 10 yr,KOR,0.25132467571036704,200
+external,trend-free,1,not reversed after 5 yr,MEX,0.25278186885231047,1184
+external,trend-free,1,not reversed after 10 yr,MEX,0.062092145201208884,1184
+external,trend-free,1,not reversed after 5 yr,PRT,0.32174899322823813,529
+external,trend-free,1,not reversed after 10 yr,PRT,0.09402286627504998,529
+external,trend-free,1,not reversed after 5 yr,TWN,0.5938507442727858,378
+external,trend-free,1,not reversed after 10 yr,TWN,0.40181575196395597,378
+external,trend-free,1,not reversed after 5 yr,ZAF,0.3454833878021126,941
+external,trend-free,1,not reversed after 10 yr,ZAF,0.12366923234455876,941
+external,trend-free,1,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.8194244188509023,118
+external,trend-free,1,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.4785645729011496,160
+external,trend-free,1,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.5193002038103005,138
+external,trend-free,1,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.4701873206454479,104
+external,trend-free,1,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.31113978494623606,80
+external,trend-free,1,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9390838132459024,3712
+external,trend-free,1,"level regained within 10 yr, <5 yr",loss 1-2 m,0.8976203631522447,4797
+external,trend-free,1,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8743478211565991,3595
+external,trend-free,1,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8254844309734204,1661
+external,trend-free,1,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7814488611871966,651
+external,"trend-free, weighted to the observed losses",1,"level regained within 10 yr, >=10 yr",all,0.49110612519374525,600
+external,observed,0,"level regained within 10 yr, >=10 yr","all, by classes",0.40196252384627795,524
+external,"trend-free, weighted to the observed losses",1,"level regained within 10 yr, <5 yr",all,0.8868205436711301,14416
+external,observed,0,"level regained within 10 yr, <5 yr","all, by classes",0.8968868348437339,13634
+external,trend-free,2,trend above zero in year 10,all,0.6865234375,1024
+external,trend-free,2,trend above 0.1 in year 10,all,0.357421875,1024
+external,trend-free,2,level at the end deeper than in year 10,all,0.35546875,1024
+external,trend-free,2,share of net deepening,<5 yr,0.11956970393657684,26057
+external,trend-free,2,share of declines,<5 yr,0.7202642562954363,26057
+external,trend-free,2,median net deepening,<5 yr,0.03379315137863159,26057
+external,trend-free,2,share of net deepening,5-9 yr,0.690947949886322,8606
+external,trend-free,2,share of declines,5-9 yr,0.2378859496365094,8606
+external,trend-free,2,median net deepening,5-9 yr,0.6421374082565308,8606
+external,trend-free,2,share of net deepening,>=10 yr,0.18948228657245636,1514
+external,trend-free,2,share of declines,>=10 yr,0.04184979406805429,1514
+external,trend-free,2,median net deepening,>=10 yr,0.8428611755371094,1514
+external,trend-free,2,median trend by elapsed time,0-3 yr,0.20533302426338196,128007
+external,trend-free,2,median trend by elapsed time,4-10 yr,0.02292601577937603,45860
+external,trend-free,2,median trend by elapsed time,>10 yr,0.011635685339570045,3493
+external,trend-free,2,median trend two years after onset,<5 yr,0.13341835141181946,26057
+external,trend-free,2,median trend two years after onset,>=10 yr,0.13197016716003418,1514
+external,trend-free,2,not reversed after 5 yr,AUS,0.45662667290131,10381
+external,trend-free,2,not reversed after 10 yr,AUS,0.18883313532511034,10381
+external,trend-free,2,not reversed after 5 yr,CHL,0.3394987065387449,1150
+external,trend-free,2,not reversed after 10 yr,CHL,0.06971481496146041,1150
+external,trend-free,2,not reversed after 5 yr,CUB,0.3436617773194342,636
+external,trend-free,2,not reversed after 10 yr,CUB,0.0814378596640022,636
+external,trend-free,2,not reversed after 5 yr,ESP,0.35110343865203464,3044
+external,trend-free,2,not reversed after 10 yr,ESP,0.1037474376076057,3044
+external,trend-free,2,not reversed after 5 yr,IND,0.24650493269364362,16462
+external,trend-free,2,not reversed after 10 yr,IND,0.03361458445084878,16462
+external,trend-free,2,not reversed after 5 yr,JAM,0.36751950122861327,629
+external,trend-free,2,not reversed after 10 yr,JAM,0.09906088981908913,629
+external,trend-free,2,not reversed after 5 yr,MEX,0.2500496956698818,1180
+external,trend-free,2,not reversed after 10 yr,MEX,0.0522048345664617,1180
+external,trend-free,2,not reversed after 5 yr,PRT,0.32693521367102,562
+external,trend-free,2,not reversed after 10 yr,PRT,0.09639016196657846,562
+external,trend-free,2,not reversed after 5 yr,TWN,0.6833923674138458,369
+external,trend-free,2,not reversed after 10 yr,TWN,0.42267412368619744,369
+external,trend-free,2,not reversed after 5 yr,ZAF,0.38058167612282795,952
+external,trend-free,2,not reversed after 10 yr,ZAF,0.10756728963811656,952
+external,trend-free,2,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.6379790354745631,129
+external,trend-free,2,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.5828987761478837,205
+external,trend-free,2,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.2992467911878891,143
+external,trend-free,2,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.3344588159922427,96
+external,trend-free,2,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.322851510440348,80
+external,trend-free,2,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9433187289813446,3572
+external,trend-free,2,"level regained within 10 yr, <5 yr",loss 1-2 m,0.9020561948863023,4748
+external,trend-free,2,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8741208977210656,3567
+external,trend-free,2,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8112983534425533,1656
+external,trend-free,2,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7943379486669546,629
+external,"trend-free, weighted to the observed losses",2,"level regained within 10 yr, >=10 yr",all,0.4276960427656311,653
+external,"trend-free, weighted to the observed losses",2,"level regained within 10 yr, <5 yr",all,0.8880884400264091,14172
+external,trend-free,3,trend above zero in year 10,all,0.6621880998080614,1042
+external,trend-free,3,trend above 0.1 in year 10,all,0.3714011516314779,1042
+external,trend-free,3,level at the end deeper than in year 10,all,0.3579654510556622,1042
+external,trend-free,3,share of net deepening,<5 yr,0.12679383158683777,25972
+external,trend-free,3,share of declines,<5 yr,0.7173000441891295,25972
+external,trend-free,3,median net deepening,<5 yr,0.038067035377025604,25972
+external,trend-free,3,share of net deepening,5-9 yr,0.6770850419998169,8738
+external,trend-free,3,share of declines,5-9 yr,0.24132788334069818,8738
+external,trend-free,3,median net deepening,5-9 yr,0.6630433797836304,8738
+external,trend-free,3,share of net deepening,>=10 yr,0.19612115621566772,1498
+external,trend-free,3,share of declines,>=10 yr,0.041372072470172334,1498
+external,trend-free,3,median net deepening,>=10 yr,0.9147884249687195,1498
+external,trend-free,3,median trend by elapsed time,0-3 yr,0.20445004105567932,128188
+external,trend-free,3,median trend by elapsed time,4-10 yr,0.025045694783329964,45978
+external,trend-free,3,median trend by elapsed time,>10 yr,0.017281722277402878,3464
+external,trend-free,3,median trend two years after onset,<5 yr,0.1321069896221161,25972
+external,trend-free,3,median trend two years after onset,>=10 yr,0.13946518301963806,1498
+external,trend-free,3,not reversed after 5 yr,AUS,0.45848261361891884,10304
+external,trend-free,3,not reversed after 10 yr,AUS,0.1923134332258395,10304
+external,trend-free,3,not reversed after 5 yr,CHL,0.33479457297734716,1194
+external,trend-free,3,not reversed after 10 yr,CHL,0.0852183939531249,1194
+external,trend-free,3,not reversed after 5 yr,CUB,0.3419767534612988,615
+external,trend-free,3,not reversed after 10 yr,CUB,0.11182186696894611,615
+external,trend-free,3,not reversed after 5 yr,ESP,0.3409806206668258,2993
+external,trend-free,3,not reversed after 10 yr,ESP,0.10722629461043003,2993
+external,trend-free,3,not reversed after 5 yr,IND,0.25637990978259223,16532
+external,trend-free,3,not reversed after 10 yr,IND,0.037082561606536564,16532
+external,trend-free,3,not reversed after 5 yr,JAM,0.40254294660573625,632
+external,trend-free,3,not reversed after 10 yr,JAM,0.12496103180909542,632
+external,trend-free,3,not reversed after 5 yr,MEX,0.24664961750560266,1192
+external,trend-free,3,not reversed after 10 yr,MEX,0.0498491649591986,1192
+external,trend-free,3,not reversed after 5 yr,PRT,0.26527540567914976,560
+external,trend-free,3,not reversed after 10 yr,PRT,0.08535289027813507,560
+external,trend-free,3,not reversed after 5 yr,THA,0.21771055088702168,200
+external,trend-free,3,not reversed after 10 yr,THA,0.21771055088702168,200
+external,trend-free,3,not reversed after 5 yr,TWN,0.6422461633771459,372
+external,trend-free,3,not reversed after 10 yr,TWN,0.44012824464609845,372
+external,trend-free,3,not reversed after 5 yr,ZAF,0.37416962981354723,961
+external,trend-free,3,not reversed after 10 yr,ZAF,0.1642223334654738,961
+external,trend-free,3,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7782933616445967,111
+external,trend-free,3,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.5271014315330481,171
+external,trend-free,3,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.3805734536082469,140
+external,trend-free,3,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.37542070378522796,103
+external,trend-free,3,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.31946188953034793,80
+external,trend-free,3,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9483214859516953,3607
+external,trend-free,3,"level regained within 10 yr, <5 yr",loss 1-2 m,0.9065775740012119,4701
+external,trend-free,3,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8678454093745653,3474
+external,trend-free,3,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8414870999829285,1735
+external,trend-free,3,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.8061096241769302,644
+external,"trend-free, weighted to the observed losses",3,"level regained within 10 yr, >=10 yr",all,0.4528130722208108,605
+external,"trend-free, weighted to the observed losses",3,"level regained within 10 yr, <5 yr",all,0.8933087408784216,14161
+external,trend-free,4,trend above zero in year 10,all,0.6752873563218391,1044
+external,trend-free,4,trend above 0.1 in year 10,all,0.3524904214559387,1044
+external,trend-free,4,level at the end deeper than in year 10,all,0.3381226053639847,1044
+external,trend-free,4,share of net deepening,<5 yr,0.06662607938051224,26177
+external,trend-free,4,share of declines,<5 yr,0.7207720689465279,26177
+external,trend-free,4,median net deepening,<5 yr,0.022369563579559326,26177
+external,trend-free,4,share of net deepening,5-9 yr,0.7245201468467712,8607
+external,trend-free,4,share of declines,5-9 yr,0.23698992235255245,8607
+external,trend-free,4,median net deepening,5-9 yr,0.6864991188049316,8607
+external,trend-free,4,share of net deepening,>=10 yr,0.20885390043258667,1534
+external,trend-free,4,share of declines,>=10 yr,0.042238008700919656,1534
+external,trend-free,4,median net deepening,>=10 yr,0.8786174058914185,1534
+external,trend-free,4,median trend by elapsed time,0-3 yr,0.2045142501592636,128641
+external,trend-free,4,median trend by elapsed time,4-10 yr,0.026327362284064293,45939
+external,trend-free,4,median trend by elapsed time,>10 yr,0.013371572829782963,3397
+external,trend-free,4,median trend two years after onset,<5 yr,0.13075439631938934,26177
+external,trend-free,4,median trend two years after onset,>=10 yr,0.13778065145015717,1534
+external,trend-free,4,not reversed after 5 yr,AUS,0.45156757420037275,10445
+external,trend-free,4,not reversed after 10 yr,AUS,0.18343481140371226,10445
+external,trend-free,4,not reversed after 5 yr,CHL,0.3216591340621467,1125
+external,trend-free,4,not reversed after 10 yr,CHL,0.0788432044030498,1125
+external,trend-free,4,not reversed after 5 yr,CUB,0.34485657592132135,627
+external,trend-free,4,not reversed after 10 yr,CUB,0.09302368615708717,627
+external,trend-free,4,not reversed after 5 yr,ESP,0.35560318669349955,3041
+external,trend-free,4,not reversed after 10 yr,ESP,0.10545104841292982,3041
+external,trend-free,4,not reversed after 5 yr,IND,0.24735844403839807,16515
+external,trend-free,4,not reversed after 10 yr,IND,0.03885238140205258,16515
+external,trend-free,4,not reversed after 5 yr,JAM,0.37984932832696056,662
+external,trend-free,4,not reversed after 10 yr,JAM,0.11445511382670745,662
+external,trend-free,4,not reversed after 5 yr,MEX,0.262053559416191,1194
+external,trend-free,4,not reversed after 10 yr,MEX,0.04641839384368114,1194
+external,trend-free,4,not reversed after 5 yr,PRT,0.2626489319195846,577
+external,trend-free,4,not reversed after 10 yr,PRT,0.06345201955550285,577
+external,trend-free,4,not reversed after 5 yr,TWN,0.7170413837958484,390
+external,trend-free,4,not reversed after 10 yr,TWN,0.48561604636513794,390
+external,trend-free,4,not reversed after 5 yr,ZAF,0.3653343232746114,908
+external,trend-free,4,not reversed after 10 yr,ZAF,0.14836488344826101,908
+external,trend-free,4,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.8013180222233702,137
+external,trend-free,4,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.5444629024773466,187
+external,trend-free,4,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.5069692054688151,141
+external,trend-free,4,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.4390266289239598,124
+external,trend-free,4,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.19778936946788306,81
+external,trend-free,4,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.944855049184357,3687
+external,trend-free,4,"level regained within 10 yr, <5 yr",loss 1-2 m,0.9104031271388466,4810
+external,trend-free,4,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8622827381095113,3564
+external,trend-free,4,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8219006088158168,1686
+external,trend-free,4,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7925276625170962,622
+external,"trend-free, weighted to the observed losses",4,"level regained within 10 yr, >=10 yr",all,0.4767884064781527,670
+external,"trend-free, weighted to the observed losses",4,"level regained within 10 yr, <5 yr",all,0.8892297762429241,14369
+external,trend-free,5,trend above zero in year 10,all,0.6638176638176638,1053
+external,trend-free,5,trend above 0.1 in year 10,all,0.37226970560303896,1053
+external,trend-free,5,level at the end deeper than in year 10,all,0.3200379867046534,1053
+external,trend-free,5,share of net deepening,<5 yr,0.09709049761295319,26391
+external,trend-free,5,share of declines,<5 yr,0.7245895337982537,26391
+external,trend-free,5,median net deepening,<5 yr,0.030196011066436768,26391
+external,trend-free,5,share of net deepening,5-9 yr,0.6871331334114075,8515
+external,trend-free,5,share of declines,5-9 yr,0.23378727142935588,8515
+external,trend-free,5,median net deepening,5-9 yr,0.6494905948638916,8515
+external,trend-free,5,share of net deepening,>=10 yr,0.21577635407447815,1516
+external,trend-free,5,share of declines,>=10 yr,0.041623194772390314,1516
+external,trend-free,5,median net deepening,>=10 yr,0.9615307450294495,1516
+external,trend-free,5,median trend by elapsed time,0-3 yr,0.2052989900112152,128813
+external,trend-free,5,median trend by elapsed time,4-10 yr,0.023693351075053215,45210
+external,trend-free,5,median trend by elapsed time,>10 yr,0.011237526312470436,3311
+external,trend-free,5,median trend two years after onset,<5 yr,0.1288406252861023,26391
+external,trend-free,5,median trend two years after onset,>=10 yr,0.1445547342300415,1516
+external,trend-free,5,not reversed after 5 yr,AUS,0.44961678462112653,10377
+external,trend-free,5,not reversed after 10 yr,AUS,0.18126919433955752,10377
+external,trend-free,5,not reversed after 5 yr,CHL,0.32581085804191695,1170
+external,trend-free,5,not reversed after 10 yr,CHL,0.07999893680857807,1170
+external,trend-free,5,not reversed after 5 yr,CUB,0.33288363178547586,622
+external,trend-free,5,not reversed after 10 yr,CUB,0.09174907556809878,622
+external,trend-free,5,not reversed after 5 yr,ESP,0.3327103795860194,3011
+external,trend-free,5,not reversed after 10 yr,ESP,0.101435026080079,3011
+external,trend-free,5,not reversed after 5 yr,IND,0.24373224612889563,16653
+external,trend-free,5,not reversed after 10 yr,IND,0.04031136177551353,16653
+external,trend-free,5,not reversed after 5 yr,JAM,0.3413426059036976,656
+external,trend-free,5,not reversed after 10 yr,JAM,0.12148249276087421,656
+external,trend-free,5,not reversed after 5 yr,MEX,0.25217268826436834,1179
+external,trend-free,5,not reversed after 10 yr,MEX,0.036003260837545424,1179
+external,trend-free,5,not reversed after 5 yr,PRT,0.3007901290022753,558
+external,trend-free,5,not reversed after 10 yr,PRT,0.07918268648202306,558
+external,trend-free,5,not reversed after 5 yr,TWN,0.6355606570020472,373
+external,trend-free,5,not reversed after 10 yr,TWN,0.4530865903129924,373
+external,trend-free,5,not reversed after 5 yr,ZAF,0.3828858819146167,962
+external,trend-free,5,not reversed after 10 yr,ZAF,0.13895966786077366,962
+external,trend-free,5,"level regained within 10 yr, >=10 yr",loss 0.5-1 m,0.7488104182319055,123
+external,trend-free,5,"level regained within 10 yr, >=10 yr",loss 1-2 m,0.6715873661453642,171
+external,trend-free,5,"level regained within 10 yr, >=10 yr",loss 2-4 m,0.31154398135842465,157
+external,trend-free,5,"level regained within 10 yr, >=10 yr",loss 4-8 m,0.33546691126539296,103
+external,trend-free,5,"level regained within 10 yr, >=10 yr",loss 8-1e+09 m,0.23557830148639347,84
+external,trend-free,5,"level regained within 10 yr, <5 yr",loss 0.5-1 m,0.9368703369515635,3725
+external,trend-free,5,"level regained within 10 yr, <5 yr",loss 1-2 m,0.9043543068174105,4701
+external,trend-free,5,"level regained within 10 yr, <5 yr",loss 2-4 m,0.8702364984553141,3576
+external,trend-free,5,"level regained within 10 yr, <5 yr",loss 4-8 m,0.8458587904375678,1748
+external,trend-free,5,"level regained within 10 yr, <5 yr",loss 8-1e+09 m,0.7769663538678999,673
+external,"trend-free, weighted to the observed losses",5,"level regained within 10 yr, >=10 yr",all,0.45077212539659,638
+external,"trend-free, weighted to the observed losses",5,"level regained within 10 yr, <5 yr",all,0.8896866472000843,14423
